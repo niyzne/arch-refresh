@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
 
 echo -e "Updating Pacman\n"
 sudo pacman -Syu
